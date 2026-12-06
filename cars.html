@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="تصفح السيارات المتاحة للبيع لدى معرض الفجر في سلطنة عمان.">
+
+    <title>السيارات | معرض الفجر</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cars.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+   
+    <header class="site-header">
+        <nav class="nav-links" id="navLinks">
+
+    <a href="index.html" data-i18n="home">الرئيسية</a>
+    <a href="cars.html" data-i18n="cars">السيارات</a>
+    <a href="about.html" data-i18n="about">من نحن</a>
+    <a href="contact.html" data-i18n="contact">تواصل معنا</a>
+
+    <button class="language-switch"
+            id="languageSwitch"
+            type="button">
+        EN
+    </button>
+
+</nav>
+
+<button class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="فتح القائمة"
+        aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+    </header>
+
+
+    <main class="cars-page">
+
+        
+        <section class="cars-heading container">
+            <span data-i18n="carsEyebrow">معرض الفجر للسيارات</span>
+
+            <h1 data-i18n="carsTitle">اكتشف سياراتنا</h1>
+
+            <p data-i18n="carsIntro">
+                تصفح السيارات المتاحة للبيع واختر السيارة المناسبة لك.
+            </p>
+        </section>
+
+
+       
+        <section class="container inventory-section">
+
+            <div class="inventory-top">
+
+                <div class="search-box">
+                    <input
+                        type="search"
+                        id="carSearch"
+                        placeholder="ابحث باسم السيارة أو الماركة..."
+                        data-i18n-placeholder="searchPlaceholder"
+                    >
+                </div>
+
+                <button class="filter-toggle"
+                        id="filterToggle"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="filterPanel"
+                        data-i18n="filterButton">
+                    تصفية السيارات
+                </button>
+
+            </div>
+
+
+            <div class="filter-panel" id="filterPanel">
+
+                <div class="filter-field">
+                    <label for="brandFilter" data-i18n="brandFilterLabel">
+                        الماركة
+                    </label>
+
+                    <select id="brandFilter">
+                        <option value="all" data-i18n="allBrands">كل الماركات</option>
+                    </select>
+                </div>
+
+
+                <div class="filter-field">
+                    <label for="yearFilter" data-i18n="yearFilterLabel">
+                        سنة الصنع
+                    </label>
+
+                    <select id="yearFilter">
+                        <option value="all" data-i18n="allYears">كل السنوات</option>
+                    </select>
+                </div>
+
+
+                <div class="filter-field">
+                    <label for="sortFilter" data-i18n="sortLabel">
+                        ترتيب حسب
+                    </label>
+
+                    <select id="sortFilter">
+                        <option value="high" data-i18n="sortHigh">السعر: الأعلى أولًا</option>
+                        <option value="low" data-i18n="sortLow">السعر: الأقل أولًا</option>
+                        <option value="newest" data-i18n="sortNewest">الأحدث موديلًا</option>
+                        <option value="oldest" data-i18n="sortOldest">الأقدم موديلًا</option>
+                    </select>
+                </div>
+
+
+                <div class="filter-field price-filter">
+
+                    <label data-i18n="priceRangeLabel">
+                        نطاق السعر (ريال عماني)
+                    </label>
+
+                    <div class="price-inputs">
+
+                        <input
+                            type="number"
+                            id="minPrice"
+                            min="0"
+                            placeholder="من"
+                            aria-label="أقل سعر"
+                        >
+
+                        <span>—</span>
+
+                        <input
+                            type="number"
+                            id="maxPrice"
+                            min="0"
+                            placeholder="إلى"
+                            aria-label="أعلى سعر"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <button class="reset-filters"
+                        id="resetFilters"
+                        type="button"
+                        data-i18n="resetFilters">
+                    إعادة ضبط الفلاتر
+                </button>
+
+            </div>
+
+
+           
+            <div class="results-heading">
+
+                <h2 data-i18n="availableCars">السيارات المتاحة</h2>
+
+                <span id="resultsCount" aria-live="polite">0 سيارة</span>
+
+            </div>
+
+
+            
+            <div class="cars-grid" id="carsGrid">
+
+                
+
+            </div>
+
+
+           
+            <div class="empty-state" id="emptyState" hidden>
+
+                <h3 data-i18n="noCarsTitle">لا توجد سيارات مطابقة</h3>
+
+                <p data-i18n="noCarsDescription">
+                    جرّب تغيير كلمات البحث أو الفلاتر.
+                </p>
+
+                <button class="btn btn-primary"
+                        id="emptyReset"
+                        type="button"
+                        data-i18n="resetFilters">
+                    إعادة ضبط الفلاتر
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+  
+    <footer class="site-footer">
+        <div class="container footer-content">
+
+            <a href="index.html" class="footer-brand">
+                <span data-i18n="brand">معرض الفجر</span>
+            </a>
+
+            <p>All Rights Reserved © Al Fajer Showroom</p>
+
+        </div>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/cars.js"></script>
+    <script src="js/cars-page.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل السيارة | معرض الفجر</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/car-page.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  
+    <header class="site-header">
+        <nav class="nav-links" id="navLinks">
+
+    <a href="index.html" data-i18n="home">الرئيسية</a>
+    <a href="cars.html" data-i18n="cars">السيارات</a>
+    <a href="about.html" data-i18n="about">من نحن</a>
+    <a href="contact.html" data-i18n="contact">تواصل معنا</a>
+
+    <button class="language-switch"
+            id="languageSwitch"
+            type="button">
+        EN
+    </button>
+
+</nav>
+
+<button class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="فتح القائمة"
+        aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+    </header>
+
+
+    <main class="car-details-page">
+
+        <div class="container">
+
+            <a href="cars.html" class="back-link" data-i18n="backToCars">
+                ← العودة إلى السيارات
+            </a>
+
+            <div id="carContent">
+
+                <section class="car-details-layout">
+
+                  
+                    <div class="car-gallery">
+
+                        <div class="main-image-wrapper">
+                            <img id="mainCarImage" src="" alt="Car image">
+                        </div>
+
+                        <div class="thumbnail-gallery" id="thumbnailGallery">
+                        </div>
+
+                    </div>
+
+
+                    
+                    <div class="car-information">
+
+                        <p class="car-page-label" data-i18n="carDetailsLabel">
+                            تفاصيل السيارة
+                        </p>
+
+                        <h1 id="carTitle"></h1>
+
+                        <div class="detail-price">
+                            <span data-i18n="priceLabel">السعر</span>
+                            <strong id="carPrice"></strong>
+                        </div>
+
+                        <h3 class="specifications-title"
+                            data-i18n="specifications">
+                            المواصفات الأساسية
+                        </h3>
+
+                        <div class="specifications-grid">
+
+                            <div class="specification">
+                                <span data-i18n="yearLabel">سنة الصنع</span>
+                                <strong id="carYear"></strong>
+                            </div>
+
+                            <div class="specification">
+                                <span data-i18n="mileageLabel">المسافة المقطوعة</span>
+                                <strong id="carMileage"></strong>
+                            </div>
+
+                            <div class="specification">
+                                <span data-i18n="engineLabel">المحرك</span>
+                                <strong id="carEngine"></strong>
+                            </div>
+
+                            <div class="specification">
+                                <span data-i18n="transmissionLabel">ناقل الحركة</span>
+                                <strong id="carTransmission"></strong>
+                            </div>
+
+
+                        </div>
+
+                        <div class="car-actions">
+
+                            <a id="bookingButton"
+                               class="car-action-button booking-button"
+                               href="#"
+                               target="_blank"
+                               rel="noopener"
+                               data-i18n="bookCar">
+                                احجز السيارة
+                            </a>
+
+                            <a id="inquiryButton"
+                               class="car-action-button inquiry-button"
+                               href="#"
+                               target="_blank"
+                               rel="noopener"
+                               data-i18n="askAboutCar">
+                                استفسر عن السيارة
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+<section class="car-description-section">
+
+    <h2>وصف السيارة ومميزاتها</h2>
+
+    <p id="carDescription"></p>
+
+    <ul id="carFeatures" class="car-features"></ul>
+
+</section>
+
+            </div>
+            <div class="car-features-section">
+  
+    <ul id="carFeatures"></ul>
+</div>
+
+
+        
+            <section id="carNotFound" class="car-not-found" hidden>
+
+                <h2 data-i18n="notFoundTitle">
+                    السيارة غير موجودة
+                </h2>
+
+                <p data-i18n="notFoundDescription">
+                    ربما تم حذف السيارة أو أنها غير متاحة حاليًا.
+                </p>
+
+                <a href="cars.html" class="back-to-inventory"
+                   data-i18n="backToInventory">
+                    تصفح السيارات
+                </a>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>All Rights Reserved © Al Fajer Showroom</p>
+        </div>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/cars.js"></script>
+    <script src="js/car-details.js"></script>
+
+</body>
+</html>

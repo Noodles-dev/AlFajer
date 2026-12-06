@@ -1,0 +1,251 @@
+
+
+.about-page {
+    min-height: 70vh;
+}
+
+
+
+.about-hero {
+    background: #181818;
+    border-bottom: 1px solid var(--border);
+    padding: 65px 0;
+    text-align: center;
+}
+
+.about-eyebrow {
+    color: var(--orange);
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 12px;
+}
+
+.about-hero h1 {
+    color: var(--white);
+    font-size: clamp(30px, 5vw, 44px);
+    margin: 0 0 15px;
+}
+
+.about-hero > .container > p:last-child {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.about-content {
+    padding: 55px 0 70px;
+}
+
+.about-story {
+    max-width: 850px;
+    margin-bottom: 55px;
+}
+
+.about-story h2,
+.about-services > h2,
+.financing-heading h2 {
+    color: var(--white);
+    font-size: clamp(22px, 3vw, 29px);
+    margin: 0 0 20px;
+}
+
+.about-story p {
+    color: var(--text);
+    font-size: 16px;
+    line-height: 2.1;
+    margin: 0 0 15px;
+}
+
+
+.about-services {
+    margin-bottom: 65px;
+}
+
+.about-services > h2 {
+    margin-bottom: 25px;
+}
+
+.about-service-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.about-service {
+    background: #202020;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 25px 22px;
+    transition: border-color 0.2s ease;
+}
+
+.about-service:hover {
+    border-color: var(--orange);
+}
+
+.service-number {
+    color: var(--orange);
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 18px;
+    direction: ltr;
+    text-align: start;
+}
+
+.about-service h3 {
+    color: var(--white);
+    font-size: 19px;
+    margin: 0 0 12px;
+}
+
+.about-service p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.financing-section {
+    background: #181818;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 28px 20px;
+}
+
+.financing-heading {
+    margin-bottom: 25px;
+}
+
+.financing-heading h2 {
+    margin-bottom: 12px;
+}
+
+.financing-heading > p:last-child {
+    color: var(--muted);
+    line-height: 1.8;
+    margin: 0;
+}
+
+.documents-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.document-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 5px;
+    border-bottom: 1px solid var(--border);
+}
+
+.document-item:last-child {
+    border-bottom: none;
+}
+
+.document-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    border: 1px solid var(--orange);
+    border-radius: 50%;
+    color: var(--orange);
+    font-size: 12px;
+    font-weight: 700;
+    direction: ltr;
+}
+
+.document-item p {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.financing-note {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 20px 0 0;
+}
+
+
+.technical-support {
+    margin-top: 10px;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.technical-support a {
+    color: var(--orange);
+    text-decoration: none;
+}
+
+.technical-support a:hover {
+    text-decoration: underline;
+}
+
+
+@media (min-width: 650px) {
+
+    .about-hero {
+        padding: 85px 0;
+    }
+
+    .about-content {
+        padding: 70px 0 85px;
+    }
+
+    .about-service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .financing-section {
+        padding: 35px;
+    }
+}
+
+
+@media (min-width: 950px) {
+
+    .about-service-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .about-service {
+        padding: 30px 25px;
+    }
+
+    .financing-section {
+        padding: 40px;
+    }
+}
+
+
+.site-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.language-switch {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-inline-start: auto;
+    order: 3;
+}
+
+.site-header .brand {
+    order: 1;
+}
+
+.site-header .nav-links {
+    order: 2;
+}

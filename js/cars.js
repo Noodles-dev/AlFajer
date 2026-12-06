@@ -1,0 +1,784 @@
+
+const cars = [
+
+    // 1. Toyota Land Cruiser GXR 2016
+    {
+        id: "CAR001",
+        brand: "Toyota",
+        model: "Land Cruiser GXR",
+        year: 2016,
+        mileage: 292000,
+        price: 15800,
+
+        origin: "خليجي / وارد وكالة عمان",
+        exteriorColor: "أبيض",
+        interiorColor: "بيج جلد",
+        transmission: "Automatic",
+        cylinders: 8,
+        engine: "4600 CC",
+        drivetrain: "",
+
+        image: "images/cars/CAR001/1.jpg",
+        images: [
+            "images/cars/CAR001/1.jpg",
+             "images/cars/CAR001/2.jpg",
+              "images/cars/CAR001/3.jpg",
+               "images/cars/CAR001/4.jpg",
+                "images/cars/CAR001/5.jpg"
+        ],
+
+        description: "تويوتا لاند كروزر GXR بحالة مميزة.",
+        features: [
+            "تشغيل بصمة",
+            "شاشة كاميرا",
+            "تحكم ستييرنج",
+            "مانع انزلاق",
+            "شاشة خلفية",
+            "مقاعد جلد كهربائية",
+            "فتحة سقف",
+            "ثلاجة",
+            "تكييف خلفي",
+            "تشغيل عن بعد",
+            "العديد من المواصفات"
+        ],
+
+        available: true
+    },
+
+
+    // 2. Mazda CX-3 2019
+    {
+        id: "CAR002",
+        brand: "Mazda",
+        model: "CX-3",
+        year: 2019,
+        mileage: 109000,
+        price: 3400,
+
+        origin: "خليجي / وارد وكالة عمان",
+        exteriorColor: "أبيض",
+        interiorColor: "أسود مخمل",
+        transmission: "Automatic",
+        cylinders: 4,
+        engine: "2000 CC",
+        drivetrain: "",
+
+        image: "images/cars/CAR002/1.jpg",
+        images: [
+            "images/cars/CAR002/1.jpg",
+            "images/cars/CAR002/2.jpg","images/cars/CAR002/3.jpg",
+            "images/cars/CAR002/4.jpg",
+            "images/cars/CAR002/5.jpg",
+            "images/cars/CAR002/6.jpg"
+        ],
+
+        description: "مازدا CX-3 موديل 2019.",
+        features: [
+            "تشغيل بصمة",
+            "شاشة كاميرا + نفجيشن",
+            "تحكم ستييرنج",
+            "شاشة تحكم باللمس",
+            "مانع انزلاق",
+            "مود سبورت",
+            "العديد من المواصفات",
+            "تأمين شامل",
+            "مفتاحين الوكالة"
+        ],
+
+        available: true
+    },
+
+
+    // 3. Toyota Land Cruiser GXR 2024
+    {
+        id: "CAR003",
+        brand: "Toyota",
+        model: "Land Cruiser GXR",
+        year: 2024,
+        mileage: 66000,
+        price: 25500,
+
+        origin: "خليجي / وارد وكالة عمان",
+        exteriorColor: "أبيض",
+        interiorColor: "بيج مخمل",
+        transmission: "Automatic",
+        cylinders: 6,
+        engine: "3000 CC",
+        drivetrain: "",
+
+        image: "images/cars/CAR003/1.jpg",
+        images: [
+            "images/cars/CAR003/1.jpg",
+            "images/cars/CAR003/2.jpg",
+            "images/cars/CAR003/3.jpg",
+            "images/cars/CAR003/4.jpg",
+            "images/cars/CAR003/5.jpg",
+            "images/cars/CAR003/6.jpg"
+        ],
+
+        description: "تويوتا لاند كروزر GXR موديل 2024.",
+        features: [
+            "تشغيل بصمة",
+            "شاشة كاميرا + نفجيشن",
+            "تحكم ستييرنج",
+            "مانع انزلاق",
+            "شاشات خلفية",
+            "مقاعد جلد كهربائية",
+            "فتحة سقف",
+            "شاحن لاسلكي",
+            "ثلاجة",
+            "دربة كهربائية",
+            "تشغيل عن بعد",
+            "العديد من المواصفات"
+        ],
+
+        available: true
+    },
+
+
+    // 4. Mitsubishi Pajero 2018
+    {
+        id: "CAR004",
+        brand: "Mitsubishi",
+        model: "Pajero",
+        year: 2018,
+        mileage: 192000,
+        price: 4800,
+
+        origin: "خليجي / وارد وكالة عمان",
+        exteriorColor: "أبيض",
+        interiorColor: "بيج جلد",
+        transmission: "Automatic",
+        cylinders: 6,
+        engine: "3500 CC",
+        drivetrain: "",
+
+        image: "images/cars/CAR004/1.jpg",
+        images: [
+            "images/cars/CAR004/1.jpg",
+             "images/cars/CAR004/2.jpg",
+              "images/cars/CAR004/3.jpg",
+               "images/cars/CAR004/4.jpg",
+                "images/cars/CAR004/5.jpg"
+        ],
+
+        description: "ميتسوبيشي باجيرو موديل 2018.",
+        features: [
+            "شاشة كاميرا + نفجيشن",
+            "حساسات أمامية وخلفية",
+            "فتحة سقف",
+            "مقاعد جلد مع تبريد وتسخين",
+            "تكييف خلفي مركزي",
+            "جير دبل",
+            "تحكم من المقود",
+            "العديد من المواصفات"
+        ],
+
+        available: true
+    },
+
+
+    // 5. Mercedes-Benz G63 AMG 2015
+    {
+        id: "CAR005",
+        brand: "Mercedes-Benz",
+        model: "G63 AMG",
+        year: 2015,
+        mileage: 193000,
+        price: 15800,
+
+        origin: "خليجي / وارد وكالة الإمارات",
+        exteriorColor: "أبيض",
+        interiorColor: "أحمر وأسود جلد",
+        transmission: "Automatic",
+        cylinders: 8,
+        engine: "5000 CC",
+        drivetrain: "",
+
+        image: "images/cars/CAR005/1.jpg",
+        images: [
+            "images/cars/CAR005/1.jpg",
+              "images/cars/CAR005/2.jpg",
+                "images/cars/CAR005/3.jpg",
+                  "images/cars/CAR005/4.jpg",
+                    "images/cars/CAR005/5.jpg",
+                      "images/cars/CAR005/6.jpg"
+
+        ],
+
+        description: "مرسيدس G63 AMG موديل 2015.",
+        features: [
+            "شاشة كاميرا + نفجيشن",
+            "حساسات أمامية وخلفية",
+            "فتحة سقف",
+            "مقاعد جلد مع تبريد وتسخين",
+            "تكييف خلفي",
+            "تحكم من المقود",
+            "شاشات خلفية",
+            "سماعات Harman",
+            "نقطة عمياء",
+            "العديد من المواصفات"
+        ],
+
+        available: true
+    },
+
+
+    // 6. MG RX5 Performance 2024
+    {
+        id: "CAR006",
+        brand: "MG",
+        model: "RX5 Performance",
+        year: 2024,
+        mileage: 82000,
+        price: 5800,
+
+        origin: "خليجي / وارد وكالة عمان",
+        exteriorColor: "رمادي",
+        interiorColor: "بيج جلد",
+        transmission: "Automatic",
+        cylinders: 4,
+        engine: "1500 CC",
+        drivetrain: "",
+
+        image: "images/cars/CAR006/1.jpg",
+        images: [
+            "images/cars/CAR006/1.jpg",
+            "images/cars/CAR006/2.jpg",
+            "images/cars/CAR006/3.jpg",
+            "images/cars/CAR006/4.jpg",
+            "images/cars/CAR006/5.jpg",
+            "images/cars/CAR006/6.jpg"
+        ],
+
+        description: "إم جي RX5 Performance موديل 2024.",
+        features: [
+            "تشغيل بصمة",
+            "شاشة كاميرا + نفجيشن",
+            "حساسات أمامية وخلفية",
+            "فتحة سقف بانوراما",
+            "مقاعد جلد مع تبريد وتسخين",
+            "تكييف خلفي",
+            "تحكم من المقود",
+            "كاميرات 360",
+            "عداد ديجيتال",
+            "شاشة كبيرة للتحكم بالصوت والتكييف",
+            "مانع الانزلاق",
+            "نزول من المنحدرات",
+            "إضاءات Full LED",
+            "العديد من المواصفات"
+        ],
+
+        available: true
+    },
+
+
+    // 7. Cadillac Escalade 2015
+    {
+        id: "CAR007",
+        brand: "Cadillac",
+        model: "Escalade",
+        year: 2015,
+        mileage: 208000,
+        price: 7400,
+
+        origin: "خليجي / وارد وكالة عمان",
+        exteriorColor: "أسود",
+        interiorColor: "بني جلد",
+        transmission: "Automatic",
+        cylinders: 8,
+        engine: "6200 CC",
+        drivetrain: "",
+
+        image: "images/cars/CAR007/1.jpg",
+        images: [
+            "images/cars/CAR007/1.jpg",
+            "images/cars/CAR007/2.jpg",
+            "images/cars/CAR007/3.jpg",
+            "images/cars/CAR007/4.jpg",
+            "images/cars/CAR007/5.jpg",
+            "images/cars/CAR007/6.jpg"
+        ],
+
+        description: "كاديلاك إسكاليد موديل 2015.",
+        features: [
+            "تشغيل بصمة",
+            "شاشة كاميرا",
+            "حساسات أمامية وخلفية",
+            "فتحة سقف",
+            "مقاعد جلد مع تبريد وتسخين وذاكرة",
+            "إضاءات LED",
+            "دخول ذكي",
+            "تكييف خلفي",
+            "هاند بريك إلكتروني",
+            "سماعات BOSE",
+            "مانع التصادم",
+            "عداد ديجيتال",
+            "تحكم من المقود",
+            "تشغيل عن بعد",
+            "درج كهربائي",
+            "ثلاجة",
+            "شاحن لاسلكي",
+            "بروجكتر",
+            "العديد من المواصفات"
+        ],
+
+        available: true
+    },
+
+
+    // 8. Lexus ES300h 2022
+    {
+        id: "CAR008",
+        brand: "Lexus",
+        model: "ES300h",
+        year: 2022,
+        mileage: 124000,
+        price: 9800,
+
+        origin: "خليجي / وارد وكالة الإمارات (الفطيم)",
+        exteriorColor: "أبيض",
+        interiorColor: "بيج جلد",
+        transmission: "Automatic",
+        cylinders: 4,
+        engine: "2500 CC",
+        drivetrain: "",
+
+        image: "images/cars/CAR008/1.jpg",
+        images: [
+           "images/cars/CAR008/1.jpg",
+            "images/cars/CAR008/2.jpg",
+            "images/cars/CAR008/3.jpg",
+            "images/cars/CAR008/4.jpg",
+            "images/cars/CAR008/5.jpg"
+        ],
+
+        description: "لكزس ES300h موديل 2022.",
+        features: [
+            "تشغيل بصمة",
+            "شاشة كاميرا",
+            "حساسات أمامية وخلفية",
+            "فتحة سقف",
+            "مقاعد جلد مع تبريد وتسخين وذاكرة",
+            "إضاءات LED",
+            "دخول ذكي",
+            "تكييف خلفي",
+            "هاند بريك تلقائي",
+            "ستارة خلفية",
+            "تحكم من المقود",
+            "العديد من المواصفات"
+        ],
+
+        available: true
+    },
+
+
+    // 9. BMW X6 M 2021
+    {
+        id: "CAR009",
+        brand: "BMW",
+        model: "X6 M",
+        year: 2021,
+        mileage: 74000,
+        price: 21800,
+
+        origin: "خليجي / وارد وكالة عمان",
+        exteriorColor: "أزرق",
+        interiorColor: "عنابي جلد",
+        transmission: "Automatic",
+        cylinders: 6,
+        engine: "3000 CC Twin Turbo",
+        drivetrain: "",
+
+        image: "images/cars/CAR009/1.jpg",
+        images: [
+           "images/cars/CAR009/1.jpg",
+            "images/cars/CAR009/2.jpg",
+            "images/cars/CAR009/3.jpg",
+            "images/cars/CAR009/4.jpg",
+            "images/cars/CAR009/5.jpg",
+            "images/cars/CAR009/6.jpg",
+              "images/cars/CAR009/7.jpg"
+        ],
+
+        description: "بي إم دبليو X6 M موديل 2021.",
+        features: [
+            "تشغيل بصمة",
+            "شاشة عداد ديجيتال",
+            "شاشة تحكم كبيرة",
+            "فتحة سقف بانوراما",
+            "حساسات أمامية وخلفية",
+            "كاميرات 360",
+            "إضاءات LED",
+            "دخول ذكي",
+            "سماعات Harman",
+            "تكييف خلفي مع تحكم",
+            "مقاعد جلد كهربائية مع تبريد وتسخين وذاكرة ووضعية مقعد",
+            "العديد من المواصفات"
+        ],
+
+        available: true
+    },
+
+
+    // 10. Toyota Avalon Limited 2016
+    {
+        id: "CAR010",
+        brand: "Toyota",
+        model: "Avalon Limited",
+        year: 2016,
+        mileage: 217000,
+        price: 5300,
+
+        origin: "خليجي / وارد وكالة عمان",
+        exteriorColor: "ذهبي",
+        interiorColor: "بيج جلد",
+        transmission: "Automatic",
+        cylinders: 6,
+        engine: "3.5 CC",
+        drivetrain: "",
+
+        image: "images/cars/CAR010/1.jpg",
+        images: [
+            "images/cars/CAR010/1.jpg",
+            "images/cars/CAR010/2.jpg",
+            "images/cars/CAR010/3.jpg",
+            "images/cars/CAR010/4.jpg",
+            "images/cars/CAR010/5.jpg"
+        ],
+
+        description: "تويوتا أفالون Limited موديل 2016.",
+        features: [
+            "تشغيل بصمة",
+            "شاشة كاميرا ونفجيشن",
+            "فتحة سقف",
+            "حساسات أمامية وخلفية",
+            "مقاعد جلد مع تبريد وتسخين وذاكرة",
+            "إضاءات LED",
+            "دخول ذكي",
+            "تكييف خلفي مع تحكم",
+            "تشغيل عن بعد",
+            "العديد من المواصفات"
+        ],
+
+        available: true
+    },
+{
+    id: "CAR011",
+    brand: "Suzuki",
+    model: "Ciaz",
+    year: 2023,
+    mileage: 145000,
+    price: 3200,
+    engine: "I4 - 1500 CC",
+    transmission: "Automatic",
+    drivetrain: "FWD",
+    image: "images/cars/CAR011/1.jpg",
+    images: ["images/cars/CAR011/1.jpg",
+            "images/cars/CAR011/2.jpg",
+            "images/cars/CAR011/3.jpg",
+            "images/cars/CAR011/4.jpg",
+            "images/cars/CAR011/5.jpg"
+            ],
+    description: "Suzuki Ciaz 2023، وارد خليجي ووكالة عمان. اللون الخارجي أبيض والداخلي بيج مخمل.",
+    features: [
+        "بلوتوث",
+        "تكييف خلفي",
+        "USB",
+        "AUX",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+
+{
+    id: "CAR012",
+    brand: "GMC",
+    model: "Yukon SLT",
+    year: 2017,
+    mileage: 245000,
+    price: 8700,
+    engine: "V8 - 5300 CC",
+    transmission: "Automatic",
+    drivetrain: "4WD",
+    image: "images/cars/CAR012/1.jpg",
+    images: [
+         "images/cars/CAR012/1.jpg",
+            "images/cars/CAR012/2.jpg",
+            "images/cars/CAR012/3.jpg",
+            "images/cars/CAR012/4.jpg",
+            "images/cars/CAR012/5.jpg"
+    ],
+    description: "GMC Yukon SLT 2017، وارد خليجي ووكالة عمان. اللون الخارجي أبيض والداخلي بيج جلد.",
+    features: [
+        "فتحة سقف",
+        "تشغيل بصمة",
+        "مقاعد جلد مع تبريد وتسخين",
+        "مانع الانزلاق",
+        "شاشة كاميرا",
+        "شاشة خلفية",
+        "حساسات اصطفاف أمامية وخلفية",
+        "ثلاجة",
+        "مانع تصادم",
+        "تكييف مركزي",
+        "شاحن لاسلكي",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+
+{
+    id: "CAR013",
+    brand: "Chery",
+    model: "Tiggo S",
+    year: 2016,
+    mileage: 86000,
+    price: 1650,
+    engine: "I4 - 2000 CC",
+    transmission: "Automatic",
+    drivetrain: "FWD",
+    image: "images/cars/CAR013/1.jpg",
+    images: [ "images/cars/CAR013/1.jpg",
+            "images/cars/CAR013/2.jpg",
+            "images/cars/CAR013/3.jpg",
+            "images/cars/CAR013/4.jpg",
+            "images/cars/CAR013/5.jpg"
+            ],
+    description: "Chery Tiggo S 2016، وارد خليجي ووكالة عمان. اللون الخارجي بني والداخلي بيج جلد.",
+    features: [
+        "شاشة وسطية وكاميرا خلفية",
+        "تشغيل بصمة",
+        "تحكم من المقود",
+        "فتحة سقف",
+        "حساسات خلفية",
+        "مفتاحين الوكالة",
+        "مقاعد جلد مع تبريد وتسخين",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+
+{
+    id: "CAR014",
+    brand: "GMC",
+    model: "Acadia SLE",
+    year: 2018,
+    mileage: 94000,
+    price: 5900,
+    engine: "V6 - 3500 CC",
+    transmission: "Automatic",
+    drivetrain: "AWD",
+    image: "images/cars/CAR014/1.jpg",
+    images: [
+         "images/cars/CAR014/1.jpg",
+            "images/cars/CAR014/2.jpg",
+            "images/cars/CAR014/3.jpg",
+            "images/cars/CAR014/4.jpg",
+            "images/cars/CAR014/5.jpg"
+    ],
+    description: "GMC Acadia SLE 2018، وارد خليجي ووكالة عمان. اللون الخارجي عنابي والداخلي بيج مخمل.",
+    features: [
+        "كاميرا خلفية",
+        "تشغيل بصمة",
+        "شاشة وسطية كبيرة",
+        "نقطة عمياء",
+        "مثبت السرعة",
+        "تكييف خلفي مركزي",
+        "مانع الانزلاق",
+        "AWD",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+
+{
+    id: "CAR015",
+    brand: "Suzuki",
+    model: "Vitara",
+    year: 2022,
+    mileage: 99000,
+    price: 4200,
+    engine: "I4 - 1600 CC",
+    transmission: "Automatic",
+    drivetrain: "4WD",
+    image: "images/cars/CAR015/1.jpg",
+    images: [
+        "images/cars/CAR015/1.jpg",
+            "images/cars/CAR015/2.jpg",
+            "images/cars/CAR015/3.jpg",
+            "images/cars/CAR015/4.jpg",
+            "images/cars/CAR015/5.jpg"
+    ],
+    description: "Suzuki Vitara 2022، وارد خليجي ووكالة عمان. اللون الخارجي أصفر وأسود والداخلي أسود مخمل.",
+    features: [
+        "تشغيل بصمة",
+        "تحكم من المقود",
+        "حساسات أمامية وخلفية",
+        "مفتاحين الوكالة",
+        "مانع الانزلاق",
+        "نظام النزول على المنحدرات",
+        "بلوتوث",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+
+{
+    id: "CAR016",
+    brand: "GMC",
+    model: "Sierra",
+    year: 2018,
+    mileage: 243000,
+    price: 6800,
+    engine: "V8 - 5300 CC",
+    transmission: "Automatic",
+    drivetrain: "4WD",
+    image: "images/cars/CAR016/1.jpg",
+    images: [
+         "images/cars/CAR016/1.jpg",
+            "images/cars/CAR016/2.jpg",
+            "images/cars/CAR016/3.jpg",
+            "images/cars/CAR016/4.jpg",
+            "images/cars/CAR016/5.jpg",
+            "images/cars/CAR016/6.jpg"
+    ],
+    description: "GMC Sierra 2018، وارد خليجي ووكالة عمان. اللون الخارجي أبيض والداخلي بيج جلد.",
+    features: [
+        "كابينة ونصف",
+        "شاشة وسطية",
+        "حساسات خلفية",
+        "تحكم من المقود",
+        "شاحن لاسلكي",
+        "تشغيل عن بعد",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+
+{
+    id: "CAR017",
+    brand: "GMC",
+    model: "Yukon Denali",
+    year: 2015,
+    mileage: 257000,
+    price: 6800,
+    engine: "V8 - 6200 CC",
+    transmission: "Automatic",
+    drivetrain: "4WD",
+    image: "images/cars/CAR017/1.jpg",
+    images: [
+         "images/cars/CAR017/1.jpg",
+            "images/cars/CAR017/2.jpg",
+            "images/cars/CAR017/3.jpg",
+            "images/cars/CAR017/4.jpg",
+            "images/cars/CAR017/5.jpg"
+    ],
+    description: "GMC Yukon Denali 2015، وارد خليجي ووكالة عمان. اللون الخارجي أبيض والداخلي بيج جلد.",
+    features: [
+        "تشغيل بصمة",
+        "تحكم من المقود",
+        "تكييف خلفي مركزي",
+        "حساسات خلفية وأمامية",
+        "ستائر كهربائية",
+        "شاحن لاسلكي",
+        "ثلاجة",
+        "شاشة DVD خلفية للسقف",
+        "مانع التصادم",
+        "فتحة سقف",
+        "نقطة عمياء",
+        "مقاعد كهربائية جلد مع تبريد وتسخين",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+
+{
+    id: "CAR018",
+    brand: "GMC",
+    model: "Yukon Denali",
+    year: 2022,
+    mileage: 97000,
+    price: 21500,
+    engine: "V8 - 6200 CC",
+    transmission: "Automatic",
+    drivetrain: "4WD",
+    image: "images/cars/CAR018/1.jpg",
+    images: [
+         "images/cars/CAR018/1.jpg",
+            "images/cars/CAR018/2.jpg",
+            "images/cars/CAR018/3.jpg",
+            "images/cars/CAR018/4.jpg",
+            "images/cars/CAR018/5.jpg"
+    ],
+    description: "GMC Yukon Denali 2022، وارد خليجي ووكالة عمان. اللون الخارجي رمادي والداخلي بيج جلد.",
+    features: [
+        "جناح خلفي",
+        "تشغيل بصمة",
+        "كاميرا خلفية",
+        "حساسات أمامية وخلفية",
+        "تحكم من المقود",
+        "شاشة وسطية 16.8 إنش",
+        "شاشات خلفية",
+        "باب ذكي يفتح بالرجل",
+        "إيقاف تشغيل تلقائي أثناء الوقوف",
+        "مقاعد كهربائية",
+        "دبل 4x4",
+        "نقطة عمياء",
+        "درج إلكتروني",
+        "تنبيه حركة اقتراب من السيارة",
+        "فتحة سقف بانوراما",
+        "عداد ديجيتال 11 إنش",
+        "بروجكتر أمامي",
+        "مرايا ديلوك",
+        "سماعات BOSE",
+        "مرايا إلكترونية",
+        "ثلاجة",
+        "تكييف خلفي مركزي",
+        "كاميرات 360",
+        "خروج عن المسار",
+        "مانع التصادم",
+        "تخشيب ديكور طبلون والأبواب",
+        "صيانة مجانية 100 ألف كم",
+        "تأمين شامل عمان والإمارات",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+
+{
+    id: "CAR019",
+    brand: "Nissan",
+    model: "Patrol Safari",
+    year: 2021,
+    mileage: 130000,
+    price: 14800,
+    engine: "I6 - 4800 CC",
+    transmission: "Automatic",
+    drivetrain: "4WD",
+    image: "images/cars/CAR019/1.jpg",
+    images: [
+         "images/cars/CAR019/1.jpg",
+            "images/cars/CAR019/2.jpg",
+            "images/cars/CAR019/3.jpg",
+            "images/cars/CAR019/4.jpg",
+            "images/cars/CAR019/5.jpg",
+            "images/cars/CAR019/6.jpg"
+    ],
+    description: "Nissan Patrol Safari 2021، وارد خليجي ووكالة عمان. اللون الخارجي أسود والداخلي بيج جلد.",
+    features: [
+        "شاشة وسطية مع كاميرا خلفية",
+        "دبل أرضي",
+        "دفلوك",
+        "خزانين بترول",
+        "تحكم من المقود",
+        "فتحة سقف",
+        "تكييف خلفي",
+        "حساسات خلفية وأمامية",
+        "مقاعد خلفية",
+        "تأمين شامل عمان والإمارات سنة",
+        "PPF شامل",
+        "العديد من المواصفات"
+    ],
+    available: true
+}
+];
