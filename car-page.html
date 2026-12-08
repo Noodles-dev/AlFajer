@@ -8,44 +8,32 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/car-page.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-  
     <header class="site-header">
         <nav class="nav-links" id="navLinks">
+            <a href="index.html" data-i18n="home">الرئيسية</a>
+            <a href="cars.html" data-i18n="cars">السيارات</a>
+            <a href="about.html" data-i18n="about">من نحن</a>
+            <a href="contact.html" data-i18n="contact">تواصل معنا</a>
 
-    <a href="index.html" data-i18n="home">الرئيسية</a>
-    <a href="cars.html" data-i18n="cars">السيارات</a>
-    <a href="about.html" data-i18n="about">من نحن</a>
-    <a href="contact.html" data-i18n="contact">تواصل معنا</a>
+            <button class="language-switch" id="languageSwitch" type="button">
+                EN
+            </button>
+        </nav>
 
-    <button class="language-switch"
-            id="languageSwitch"
-            type="button">
-        EN
-    </button>
-
-</nav>
-
-<button class="menu-toggle"
-        id="menuToggle"
-        type="button"
-        aria-label="فتح القائمة"
-        aria-expanded="false">
-    <span></span>
-    <span></span>
-    <span></span>
-</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
     </header>
 
-
     <main class="car-details-page">
-
         <div class="container">
 
             <a href="cars.html" class="back-link" data-i18n="backToCars">
@@ -56,20 +44,28 @@
 
                 <section class="car-details-layout">
 
-                  
                     <div class="car-gallery">
 
-                        <div class="main-image-wrapper">
-                            <img id="mainCarImage" src="" alt="Car image">
+                        <div class="main-image-wrapper" id="mainImageWrapper">
+                            <img id="mainCarImage" src="" alt="Car image" draggable="false">
+
+                            <button class="gallery-arrow gallery-prev" id="galleryPrev" type="button" aria-label="Previous image">
+                                &#10094;
+                            </button>
+
+                            <button class="gallery-arrow gallery-next" id="galleryNext" type="button" aria-label="Next image">
+                                &#10095;
+                            </button>
+
+                            <span class="gallery-counter" id="galleryCounter"></span>
                         </div>
 
-                        <div class="thumbnail-gallery" id="thumbnailGallery">
-                        </div>
+                        <div class="gallery-indicators" id="galleryIndicators"></div>
+
+                        <div class="thumbnail-gallery" id="thumbnailGallery"></div>
 
                     </div>
 
-
-                    
                     <div class="car-information">
 
                         <p class="car-page-label" data-i18n="carDetailsLabel">
@@ -83,8 +79,7 @@
                             <strong id="carPrice"></strong>
                         </div>
 
-                        <h3 class="specifications-title"
-                            data-i18n="specifications">
+                        <h3 class="specifications-title" data-i18n="specifications">
                             المواصفات الأساسية
                         </h3>
 
@@ -110,26 +105,15 @@
                                 <strong id="carTransmission"></strong>
                             </div>
 
-
                         </div>
 
                         <div class="car-actions">
 
-                            <a id="bookingButton"
-                               class="car-action-button booking-button"
-                               href="#"
-                               target="_blank"
-                               rel="noopener"
-                               data-i18n="bookCar">
+                            <a id="bookingButton" class="car-action-button booking-button" href="#" target="_blank" rel="noopener" data-i18n="bookCar">
                                 احجز السيارة
                             </a>
 
-                            <a id="inquiryButton"
-                               class="car-action-button inquiry-button"
-                               href="#"
-                               target="_blank"
-                               rel="noopener"
-                               data-i18n="askAboutCar">
+                            <a id="inquiryButton" class="car-action-button inquiry-button" href="#" target="_blank" rel="noopener" data-i18n="askAboutCar">
                                 استفسر عن السيارة
                             </a>
 
@@ -139,25 +123,14 @@
 
                 </section>
 
-
-<section class="car-description-section">
-
-    <h2>وصف السيارة ومميزاتها</h2>
-
-    <p id="carDescription"></p>
-
-    <ul id="carFeatures" class="car-features"></ul>
-
-</section>
+                <section class="car-description-section">
+                    <h2 data-i18n="descriptionTitle">وصف السيارة ومميزاتها</h2>
+                    <p id="carDescription"></p>
+                    <ul id="carFeatures" class="car-features"></ul>
+                </section>
 
             </div>
-            <div class="car-features-section">
-  
-    <ul id="carFeatures"></ul>
-</div>
 
-
-        
             <section id="carNotFound" class="car-not-found" hidden>
 
                 <h2 data-i18n="notFoundTitle">
@@ -168,23 +141,38 @@
                     ربما تم حذف السيارة أو أنها غير متاحة حاليًا.
                 </p>
 
-                <a href="cars.html" class="back-to-inventory"
-                   data-i18n="backToInventory">
+                <a href="cars.html" class="back-to-inventory" data-i18n="backToInventory">
                     تصفح السيارات
                 </a>
 
             </section>
 
         </div>
-
     </main>
+
+    <div class="image-lightbox" id="imageLightbox" hidden>
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">
+            &times;
+        </button>
+
+        <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous image">
+            &#10094;
+        </button>
+
+        <img id="lightboxImage" src="" alt="Car image">
+
+        <button class="lightbox-arrow lightbox-next" id="lightboxNext" type="button" aria-label="Next image">
+            &#10095;
+        </button>
+
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+    </div>
 
     <footer class="site-footer">
         <div class="container">
             <p>All Rights Reserved © Al Fajer Showroom</p>
         </div>
     </footer>
-
 
     <script src="js/main.js"></script>
     <script src="js/cars.js"></script>

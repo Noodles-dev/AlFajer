@@ -15,7 +15,7 @@ const cars = [
         interiorColor: "بيج جلد",
         transmission: "Automatic",
         cylinders: 8,
-        engine: "4600 CC",
+        engine: "V8-4600 CC",
         drivetrain: "",
 
         image: "images/cars/CAR001/1.jpg",
@@ -60,7 +60,7 @@ const cars = [
         interiorColor: "أسود مخمل",
         transmission: "Automatic",
         cylinders: 4,
-        engine: "2000 CC",
+        engine: "I4-2000 CC",
         drivetrain: "",
 
         image: "images/cars/CAR002/1.jpg",
@@ -89,52 +89,48 @@ const cars = [
     },
 
 
-    // 3. Toyota Land Cruiser GXR 2024
     {
-        id: "CAR003",
-        brand: "Toyota",
-        model: "Land Cruiser GXR",
-        year: 2024,
-        mileage: 66000,
-        price: 25500,
+    id: "CAR003",
+    brand: "Suzuki",
+    model: "Vitara ALLGRIP",
+    year: 2022,
+    mileage: 100000,
+    price: 4300,
 
-        origin: "خليجي / وارد وكالة عمان",
-        exteriorColor: "أبيض",
-        interiorColor: "بيج مخمل",
-        transmission: "Automatic",
-        cylinders: 6,
-        engine: "3000 CC",
-        drivetrain: "",
+    origin: "خليجي / وكالة عمان موسى عبدالرحمن",
+    exteriorColor: "أزرق تركوازي وأسود",
+    interiorColor: "أسود",
+    transmission: "Automatic",
+    
+    engine: "I4-1600",
+    drivetrain: "ALLGRIP",
 
-        image: "images/cars/CAR003/1.jpg",
-        images: [
-            "images/cars/CAR003/1.jpg",
-            "images/cars/CAR003/2.jpg",
-            "images/cars/CAR003/3.jpg",
-            "images/cars/CAR003/4.jpg",
-            "images/cars/CAR003/5.jpg",
-            "images/cars/CAR003/6.jpg"
-        ],
+    image: "images/cars/CAR003/1.jpg",
+    images: [
+      "images/cars/CAR003/1.jpg",
+      "images/cars/CAR003/2.jpg",
+      "images/cars/CAR003/3.jpg",
+      "images/cars/CAR003/4.jpg",
+      "images/cars/CAR003/5.jpg",
+      "images/cars/CAR003/6.jpg",
+      "images/cars/CAR003/7.jpg"
+    ],
 
-        description: "تويوتا لاند كروزر GXR موديل 2024.",
-        features: [
-            "تشغيل بصمة",
-            "شاشة كاميرا + نفجيشن",
-            "تحكم ستييرنج",
-            "مانع انزلاق",
-            "شاشات خلفية",
-            "مقاعد جلد كهربائية",
-            "فتحة سقف",
-            "شاحن لاسلكي",
-            "ثلاجة",
-            "دربة كهربائية",
-            "تشغيل عن بعد",
-            "العديد من المواصفات"
-        ],
+    features: [
+      "المركبة بحالة ممتازة",
+      "رقم 2",
+      "طرف ثالث سنة",
+      "صيانة الوكالة",
+      "مقاعد مخمل وجلد",
+      "حساسات اصطفاف خلفية",
+      "تحكم من المقود",
+      "نظام القيادة الرياضية",
+      "مفاتيح الوكالة",
+      "العديد من المواصفات"
+    ],
 
-        available: true
-    },
-
+     available: true
+  },
 
     // 4. Mitsubishi Pajero 2018
     {
@@ -149,8 +145,8 @@ const cars = [
         exteriorColor: "أبيض",
         interiorColor: "بيج جلد",
         transmission: "Automatic",
-        cylinders: 6,
-        engine: "3500 CC",
+
+        engine: "V6-3500 CC",
         drivetrain: "",
 
         image: "images/cars/CAR004/1.jpg",
@@ -191,8 +187,8 @@ const cars = [
         exteriorColor: "أبيض",
         interiorColor: "أحمر وأسود جلد",
         transmission: "Automatic",
-        cylinders: 8,
-        engine: "5000 CC",
+        
+        engine: "V8-5000 CC",
         drivetrain: "",
 
         image: "images/cars/CAR005/1.jpg",
@@ -238,7 +234,7 @@ const cars = [
         interiorColor: "بيج جلد",
         transmission: "Automatic",
         cylinders: 4,
-        engine: "1500 CC",
+        engine: "I4-1500 CC",
         drivetrain: "",
 
         image: "images/cars/CAR006/1.jpg",
@@ -341,7 +337,7 @@ const cars = [
         interiorColor: "بيج جلد",
         transmission: "Automatic",
         cylinders: 4,
-        engine: "2500 CC",
+        engine: "I4-2500 CC",
         drivetrain: "",
 
         image: "images/cars/CAR008/1.jpg",
@@ -387,7 +383,7 @@ const cars = [
         interiorColor: "عنابي جلد",
         transmission: "Automatic",
         cylinders: 6,
-        engine: "3000 CC Twin Turbo",
+        engine: "V6-3000 CC Twin Turbo",
         drivetrain: "",
 
         image: "images/cars/CAR009/1.jpg",
@@ -435,7 +431,7 @@ const cars = [
         interiorColor: "بيج جلد",
         transmission: "Automatic",
         cylinders: 6,
-        engine: "3.5 CC",
+        engine: "V6-3500 CC",
         drivetrain: "",
 
         image: "images/cars/CAR010/1.jpg",
@@ -470,7 +466,7 @@ const cars = [
     year: 2023,
     mileage: 145000,
     price: 3200,
-    engine: "I4 - 1500 CC",
+    engine: "I4-1500 CC",
     transmission: "Automatic",
     drivetrain: "FWD",
     image: "images/cars/CAR011/1.jpg",
@@ -498,7 +494,7 @@ const cars = [
     year: 2017,
     mileage: 245000,
     price: 8700,
-    engine: "V8 - 5300 CC",
+    engine: "V8-5300 CC",
     transmission: "Automatic",
     drivetrain: "4WD",
     image: "images/cars/CAR012/1.jpg",
@@ -534,7 +530,7 @@ const cars = [
     year: 2016,
     mileage: 86000,
     price: 1650,
-    engine: "I4 - 2000 CC",
+    engine: "I4-2000 CC",
     transmission: "Automatic",
     drivetrain: "FWD",
     image: "images/cars/CAR013/1.jpg",
@@ -565,7 +561,7 @@ const cars = [
     year: 2018,
     mileage: 94000,
     price: 5900,
-    engine: "V6 - 3500 CC",
+    engine: "V6-3500 CC",
     transmission: "Automatic",
     drivetrain: "AWD",
     image: "images/cars/CAR014/1.jpg",
@@ -594,11 +590,11 @@ const cars = [
 {
     id: "CAR015",
     brand: "Suzuki",
-    model: "Vitara",
+    model: "Vitara ALLGRIP",
     year: 2022,
     mileage: 99000,
     price: 4200,
-    engine: "I4 - 1600 CC",
+    engine: "I4-1600 CC",
     transmission: "Automatic",
     drivetrain: "4WD",
     image: "images/cars/CAR015/1.jpg",
@@ -630,7 +626,7 @@ const cars = [
     year: 2018,
     mileage: 243000,
     price: 6800,
-    engine: "V8 - 5300 CC",
+    engine: "V8-5300 CC",
     transmission: "Automatic",
     drivetrain: "4WD",
     image: "images/cars/CAR016/1.jpg",
@@ -662,7 +658,7 @@ const cars = [
     year: 2015,
     mileage: 257000,
     price: 6800,
-    engine: "V8 - 6200 CC",
+    engine: "V8-6200 CC",
     transmission: "Automatic",
     drivetrain: "4WD",
     image: "images/cars/CAR017/1.jpg",
@@ -699,7 +695,7 @@ const cars = [
     year: 2022,
     mileage: 97000,
     price: 21500,
-    engine: "V8 - 6200 CC",
+    engine: "V8-6200 CC",
     transmission: "Automatic",
     drivetrain: "4WD",
     image: "images/cars/CAR018/1.jpg",
@@ -752,7 +748,7 @@ const cars = [
     year: 2021,
     mileage: 130000,
     price: 14800,
-    engine: "I6 - 4800 CC",
+    engine: "I6-4800 CC",
     transmission: "Automatic",
     drivetrain: "4WD",
     image: "images/cars/CAR019/1.jpg",
