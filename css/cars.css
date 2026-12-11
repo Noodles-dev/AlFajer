@@ -348,3 +348,46 @@ html[dir="ltr"] .car-price {
     }
 
 }
+.car-image {
+    position: relative;
+}
+
+.car-discount-badge {
+    position: absolute;
+    top: 12px;
+    inset-inline-start: 12px;
+    z-index: 2;
+    background: var(--red);
+    color: #fff;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 800;
+    direction: ltr;
+}
+
+.car-price-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+}
+
+.car-old-price {
+    color: #999;
+    font-size: 13px;
+    text-decoration: line-through;
+    direction: ltr;
+}
+
+.car-old-price small {
+    font-size: 10px;
+}
+
+.car-price-group .car-price {
+    color: var(--orange);
+}
+
+html[dir="ltr"] .car-price-group {
+    align-items: flex-start;
+}

@@ -437,3 +437,88 @@
 [hidden] {
     display: none !important;
 }
+.detail-old-price {
+    color: #999;
+    font-size: 15px;
+    text-decoration: line-through;
+    direction: ltr;
+}
+
+.discounted-detail-price {
+    color: var(--orange) !important;
+}
+
+.detail-discount-badge {
+    display: inline-block;
+    width: fit-content;
+    background: var(--red);
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 800;
+    direction: ltr;
+}
+.gallery-prev {
+    left: 12px;
+    right: auto;
+}
+
+.gallery-next {
+    right: 12px;
+    left: auto;
+}
+
+.lightbox-prev {
+    left: 15px;
+    right: auto;
+}
+
+.lightbox-next {
+    right: 15px;
+    left: auto;
+}
+.detail-price {
+    flex-wrap: wrap;
+}
+
+.detail-price strong {
+    direction: ltr;
+}
+.gallery-arrow,
+.lightbox-arrow {
+    direction: ltr !important;
+    unicode-bidi: isolate !important;
+    writing-mode: horizontal-tb;
+    text-align: center;
+}
+
+.gallery-prev,
+.lightbox-prev {
+    left: 12px;
+    right: auto;
+}
+
+.gallery-next,
+.lightbox-next {
+    right: 12px;
+    left: auto;
+}
+
+@media (max-width: 500px) {
+    .gallery-prev {
+        left: 8px;
+    }
+
+    .gallery-next {
+        right: 8px;
+    }
+
+    .lightbox-prev {
+        left: 5px;
+    }
+
+    .lightbox-next {
+        right: 5px;
+    }
+}

@@ -79,6 +79,66 @@ let carImages = [];
 let currentImageIndex = 0;
 let touchStartX = 0;
 let touchStartY = 0;
+let mouseStartX = 0;
+let mouseStartY = 0;
+let mouseIsDown = false;
+
+function isRTL() {
+    return document.documentElement.dir === "rtl";
+}
+
+function getTodayDate() {
+    const now = new Date();
+    const year = now.getFullYear();
+    const month = String(now.getMonth() + 1).padStart(2, "0");
+    const day = String(now.getDate()).padStart(2, "0");
+
+    return `${year}-${month}-${day}`;
+}
+
+function getDiscountInfo(car) {
+    const discount = car.discount;
+
+    if (!discount || !Number.isFinite(Number(discount.value)) || Number(discount.value) <= 0) {
+        return null;
+    }
+
+    const today = getTodayDate();
+
+    if (discount.startDate && today < discount.startDate) {
+        return null;
+    }
+
+    if (discount.endDate && today > discount.endDate) {
+        return null;
+    }
+
+    let discountAmount = 0;
+
+    if (discount.type === "percentage") {
+        discountAmount = car.price * Number(discount.value) / 100;
+    } else if (discount.type === "fixed") {
+        discountAmount = Number(discount.value);
+    } else {
+        return null;
+    }
+
+    discountAmount = Math.min(car.price, discountAmount);
+
+    const discountedPrice = Math.max(0, car.price - discountAmount);
+
+    if (discountedPrice >= car.price) {
+        return null;
+    }
+
+    return {
+        originalPrice: car.price,
+        discountedPrice,
+        discountAmount,
+        type: discount.type,
+        value: Number(discount.value)
+    };
+}
 
 function formatPrice(price) {
     return new Intl.NumberFormat(
@@ -89,6 +149,22 @@ function formatPrice(price) {
             maximumFractionDigits: 0
         }
     ).format(price);
+}
+
+function getDiscountLabel(discount) {
+    if (discount.type === "percentage") {
+        return currentLanguage === "ar"
+            ? `خصم ${discount.value}%`
+            : `${discount.value}% OFF`;
+    }
+
+    const amount = Number(discount.discountAmount).toLocaleString(
+        currentLanguage === "ar" ? "ar-OM" : "en-OM"
+    );
+
+    return currentLanguage === "ar"
+        ? `خصم ${amount} ر.ع`
+        : `${amount} OMR OFF`;
 }
 
 function showCarNotFound() {
@@ -140,6 +216,44 @@ function goToImage(index) {
 
     currentImageIndex = (index + carImages.length) % carImages.length;
     updateGallery();
+}
+
+function goToNextImage() {
+    goToImage(currentImageIndex - 1);
+}
+
+function goToPreviousImage() {
+    goToImage(currentImageIndex + 1);
+}
+
+function handleSwipe(differenceX, differenceY) {
+    if (
+        Math.abs(differenceX) <= 45 ||
+        Math.abs(differenceX) <= Math.abs(differenceY)
+    ) {
+        return;
+    }
+
+    if (isRTL()) {
+        if (differenceX > 0) {
+            goToNextImage();
+        } else {
+            goToPreviousImage();
+        }
+    } else {
+        if (differenceX < 0) {
+            goToNextImage();
+        } else {
+            goToPreviousImage();
+        }
+    }
+}
+function updateGalleryDirection() {
+    galleryPrev.textContent = "❮";
+    galleryNext.textContent = "❯";
+
+    lightboxPrev.textContent = "❮";
+    lightboxNext.textContent = "❯";
 }
 
 function createGallery() {
@@ -194,6 +308,7 @@ function createGallery() {
     galleryIndicators.hidden = carImages.length <= 1;
     thumbnailGallery.hidden = carImages.length <= 1;
 
+    updateGalleryDirection();
     updateGallery();
 }
 
@@ -217,6 +332,43 @@ function closeLightbox() {
     document.body.style.overflow = "";
 }
 
+function renderDiscount(discount) {
+    const priceContainer = carPrice.parentElement;
+
+    let oldPrice = document.getElementById("carOldPrice");
+    let discountBadge = document.getElementById("detailDiscountBadge");
+
+    if (!oldPrice) {
+        oldPrice = document.createElement("span");
+        oldPrice.id = "carOldPrice";
+        oldPrice.className = "detail-old-price";
+        carPrice.before(oldPrice);
+    }
+
+    if (!discountBadge) {
+        discountBadge = document.createElement("span");
+        discountBadge.id = "detailDiscountBadge";
+        discountBadge.className = "detail-discount-badge";
+        priceContainer.appendChild(discountBadge);
+    }
+
+    if (discount) {
+        oldPrice.textContent = formatPrice(discount.originalPrice);
+        oldPrice.hidden = false;
+
+        carPrice.textContent = formatPrice(discount.discountedPrice);
+        carPrice.classList.add("discounted-detail-price");
+
+        discountBadge.textContent = getDiscountLabel(discount);
+        discountBadge.hidden = false;
+    } else {
+        oldPrice.hidden = true;
+        discountBadge.hidden = true;
+        carPrice.classList.remove("discounted-detail-price");
+        carPrice.textContent = formatPrice(selectedCar.price);
+    }
+}
+
 function renderCar() {
     if (!selectedCar) {
         showCarNotFound();
@@ -229,7 +381,9 @@ function renderCar() {
     document.title = `${carName} | معرض الفجر`;
 
     carTitle.textContent = carName;
-    carPrice.textContent = formatPrice(selectedCar.price);
+
+    const discount = getDiscountInfo(selectedCar);
+    renderDiscount(discount);
 
     carYear.textContent = selectedCar.year;
 
@@ -253,7 +407,7 @@ function renderCar() {
 
     createGallery();
 
-    const whatsappNumber = "96899554471";
+    const whatsappNumber = "96899324490";
 
     const bookingMessage =
         `السلام عليكم، أريد حجز سيارة ${carName}.`;
@@ -271,6 +425,9 @@ function renderCar() {
 function updateDetailLanguage(language) {
     currentLanguage = language === "en" ? "en" : "ar";
 
+    document.documentElement.lang = currentLanguage;
+    document.documentElement.dir = currentLanguage === "ar" ? "rtl" : "ltr";
+
     document.querySelectorAll("[data-i18n]").forEach(element => {
         const key = element.dataset.i18n;
         const translatedText = detailTranslations[currentLanguage][key];
@@ -280,15 +437,16 @@ function updateDetailLanguage(language) {
         }
     });
 
+    updateGalleryDirection();
     renderCar();
 }
 
 galleryPrev.addEventListener("click", () => {
-    goToImage(currentImageIndex - 1);
+    goToPreviousImage();
 });
 
 galleryNext.addEventListener("click", () => {
-    goToImage(currentImageIndex + 1);
+    goToNextImage();
 });
 
 mainCarImage.addEventListener("click", openLightbox);
@@ -296,11 +454,11 @@ mainCarImage.addEventListener("click", openLightbox);
 lightboxClose.addEventListener("click", closeLightbox);
 
 lightboxPrev.addEventListener("click", () => {
-    goToImage(currentImageIndex - 1);
+    goToPreviousImage();
 });
 
 lightboxNext.addEventListener("click", () => {
-    goToImage(currentImageIndex + 1);
+    goToNextImage();
 });
 
 imageLightbox.addEventListener("click", event => {
@@ -316,39 +474,34 @@ document.addEventListener("keydown", event => {
         }
 
         if (event.key === "ArrowLeft") {
-            goToImage(currentImageIndex + 1);
+            isRTL() ? goToNextImage() : goToPreviousImage();
         }
 
         if (event.key === "ArrowRight") {
-            goToImage(currentImageIndex - 1);
+            isRTL() ? goToPreviousImage() : goToNextImage();
         }
     }
 });
 
-mainImageWrapper.addEventListener("touchstart", event => {
-    touchStartX = event.changedTouches[0].screenX;
-    touchStartY = event.changedTouches[0].screenY;
-}, { passive: true });
+function addTouchSwipe(element) {
+    element.addEventListener("touchstart", event => {
+        touchStartX = event.changedTouches[0].screenX;
+        touchStartY = event.changedTouches[0].screenY;
+    }, { passive: true });
 
-mainImageWrapper.addEventListener("touchend", event => {
-    const touchEndX = event.changedTouches[0].screenX;
-    const touchEndY = event.changedTouches[0].screenY;
+    element.addEventListener("touchend", event => {
+        const touchEndX = event.changedTouches[0].screenX;
+        const touchEndY = event.changedTouches[0].screenY;
 
-    const differenceX = touchEndX - touchStartX;
-    const differenceY = touchEndY - touchStartY;
+        handleSwipe(
+            touchEndX - touchStartX,
+            touchEndY - touchStartY
+        );
+    }, { passive: true });
+}
 
-    if (Math.abs(differenceX) > 45 && Math.abs(differenceX) > Math.abs(differenceY)) {
-        if (differenceX > 0) {
-            goToImage(currentImageIndex - 1);
-        } else {
-            goToImage(currentImageIndex + 1);
-        }
-    }
-}, { passive: true });
-
-let mouseStartX = 0;
-let mouseStartY = 0;
-let mouseIsDown = false;
+addTouchSwipe(mainImageWrapper);
+addTouchSwipe(imageLightbox);
 
 mainImageWrapper.addEventListener("mousedown", event => {
     mouseStartX = event.clientX;
@@ -361,16 +514,10 @@ mainImageWrapper.addEventListener("mouseup", event => {
         return;
     }
 
-    const differenceX = event.clientX - mouseStartX;
-    const differenceY = event.clientY - mouseStartY;
-
-    if (Math.abs(differenceX) > 45 && Math.abs(differenceX) > Math.abs(differenceY)) {
-        if (differenceX > 0) {
-            goToImage(currentImageIndex - 1);
-        } else {
-            goToImage(currentImageIndex + 1);
-        }
-    }
+    handleSwipe(
+        event.clientX - mouseStartX,
+        event.clientY - mouseStartY
+    );
 
     mouseIsDown = false;
 });
@@ -378,27 +525,6 @@ mainImageWrapper.addEventListener("mouseup", event => {
 mainImageWrapper.addEventListener("mouseleave", () => {
     mouseIsDown = false;
 });
-
-imageLightbox.addEventListener("touchstart", event => {
-    touchStartX = event.changedTouches[0].screenX;
-    touchStartY = event.changedTouches[0].screenY;
-}, { passive: true });
-
-imageLightbox.addEventListener("touchend", event => {
-    const touchEndX = event.changedTouches[0].screenX;
-    const touchEndY = event.changedTouches[0].screenY;
-
-    const differenceX = touchEndX - touchStartX;
-    const differenceY = touchEndY - touchStartY;
-
-    if (Math.abs(differenceX) > 45 && Math.abs(differenceX) > Math.abs(differenceY)) {
-        if (differenceX > 0) {
-            goToImage(currentImageIndex - 1);
-        } else {
-            goToImage(currentImageIndex + 1);
-        }
-    }
-}, { passive: true });
 
 window.addEventListener("languageChanged", event => {
     updateDetailLanguage(event.detail.language);

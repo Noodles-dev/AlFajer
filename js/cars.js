@@ -377,6 +377,12 @@ const cars = [
         year: 2021,
         mileage: 74000,
         price: 21800,
+        discount: {
+            type: "fixed",
+
+            value: 2100,
+
+        },
 
         origin: "خليجي / وارد وكالة عمان",
         exteriorColor: "أزرق",
@@ -651,42 +657,6 @@ const cars = [
     available: true
 },
 
-{
-    id: "CAR017",
-    brand: "GMC",
-    model: "Yukon Denali",
-    year: 2015,
-    mileage: 257000,
-    price: 6800,
-    engine: "V8-6200 CC",
-    transmission: "Automatic",
-    drivetrain: "4WD",
-    image: "images/cars/CAR017/1.jpg",
-    images: [
-         "images/cars/CAR017/1.jpg",
-            "images/cars/CAR017/2.jpg",
-            "images/cars/CAR017/3.jpg",
-            "images/cars/CAR017/4.jpg",
-            "images/cars/CAR017/5.jpg"
-    ],
-    description: "GMC Yukon Denali 2015، وارد خليجي ووكالة عمان. اللون الخارجي أبيض والداخلي بيج جلد.",
-    features: [
-        "تشغيل بصمة",
-        "تحكم من المقود",
-        "تكييف خلفي مركزي",
-        "حساسات خلفية وأمامية",
-        "ستائر كهربائية",
-        "شاحن لاسلكي",
-        "ثلاجة",
-        "شاشة DVD خلفية للسقف",
-        "مانع التصادم",
-        "فتحة سقف",
-        "نقطة عمياء",
-        "مقاعد كهربائية جلد مع تبريد وتسخين",
-        "العديد من المواصفات"
-    ],
-    available: true
-},
 
 {
     id: "CAR018",
@@ -741,40 +711,5 @@ const cars = [
     available: true
 },
 
-{
-    id: "CAR019",
-    brand: "Nissan",
-    model: "Patrol Safari",
-    year: 2021,
-    mileage: 130000,
-    price: 14800,
-    engine: "I6-4800 CC",
-    transmission: "Automatic",
-    drivetrain: "4WD",
-    image: "images/cars/CAR019/1.jpg",
-    images: [
-         "images/cars/CAR019/1.jpg",
-            "images/cars/CAR019/2.jpg",
-            "images/cars/CAR019/3.jpg",
-            "images/cars/CAR019/4.jpg",
-            "images/cars/CAR019/5.jpg",
-            "images/cars/CAR019/6.jpg"
-    ],
-    description: "Nissan Patrol Safari 2021، وارد خليجي ووكالة عمان. اللون الخارجي أسود والداخلي بيج جلد.",
-    features: [
-        "شاشة وسطية مع كاميرا خلفية",
-        "دبل أرضي",
-        "دفلوك",
-        "خزانين بترول",
-        "تحكم من المقود",
-        "فتحة سقف",
-        "تكييف خلفي",
-        "حساسات خلفية وأمامية",
-        "مقاعد خلفية",
-        "تأمين شامل عمان والإمارات سنة",
-        "PPF شامل",
-        "العديد من المواصفات"
-    ],
-    available: true
-}
+
 ];
