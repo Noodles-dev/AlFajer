@@ -658,6 +658,52 @@ const cars = [
 },
 
 
+
+
+
+{
+    id: "CAR017",
+    brand: "Toyota",
+    model: "Camry XLE",
+    year: 2018,
+    mileage: 189000,
+    price: 6500,
+    engine: "I4-2500 CC",
+    transmission: "Automatic",
+    drivetrain: "FWD",
+    image: "images/cars/CAR017/1.jpg",
+    images: [
+         "images/cars/CAR017/1.jpg",
+            "images/cars/CAR017/2.jpg",
+            "images/cars/CAR017/3.jpg",
+            "images/cars/CAR017/4.jpg",
+            "images/cars/CAR017/5.jpg",
+             "images/cars/CAR017/6.jpg",
+              "images/cars/CAR017/7.jpg",
+               "images/cars/CAR017/8.jpg"
+    ],
+    description: "Toyota Camry XLE 2018، وارد كلين تايتل. اللون الخارجي أبيض والداخلي بيج جلد.",
+    features: [
+        "تشغيل بصمة",
+        "شاشة كاميرا",
+        "تحكم ستيرنج",
+        "مانع الانزلاق",
+        "مقاعد جلد كهربائية",
+        "فتحة سقف بانوراما",
+        "تكييف خلفي",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+
+
+
+
+
+
+
+
+
 {
     id: "CAR018",
     brand: "GMC",
