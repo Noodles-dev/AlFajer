@@ -567,6 +567,13 @@ const cars = [
     year: 2018,
     mileage: 94000,
     price: 5900,
+    discount: {
+            type: "fixed",
+
+            value: 600,
+
+        },
+
     engine: "V6-3500 CC",
     transmission: "Automatic",
     drivetrain: "AWD",
@@ -909,4 +916,79 @@ const cars = [
     ],
     available: true
 },
+
+{
+    id: "CAR023",
+    brand: "Suzuki",
+    model: "Vitara",
+    year: 2021,
+    mileage: 142000,
+    price: 3800,
+    engine: "I4-1600 CC",
+    transmission: "Automatic",
+    
+    image: "images/cars/CAR023/1.jpg",
+    images: [
+        "images/cars/CAR023/1.jpg",
+        "images/cars/CAR023/2.jpg",
+        "images/cars/CAR023/3.jpg",
+        "images/cars/CAR023/4.jpg",
+        "images/cars/CAR023/5.jpg",
+        "images/cars/CAR023/6.jpg",
+        "images/cars/CAR023/7.jpg"
+    ],
+    description: "Suzuki Vitara 2021، خليجي وارد وكالة عمان. اللون الخارجي أصفر وأسود والداخلي أسود مخمل.",
+    features: [
+        "تشغيل بصمة",
+        "تحكم من المقود",
+        "حساسات أمامية وخلفية",
+        "مفتاحين الوكالة",
+        "مانع الانزلاق",
+        "نظام النزول على المنحدرات",
+        "بلوتوث",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+{
+    id: "CAR024",
+    brand: "MG",
+    model: "RX5 Performance",
+    year: 2023,
+    mileage: 107000,
+    price: 4500,
+    engine: "I4-1500 CC",
+    transmission: "Automatic",
+   
+    image: "images/cars/CAR024/1.jpg",
+    images: [
+        "images/cars/CAR024/1.jpg",
+        "images/cars/CAR024/2.jpg",
+        "images/cars/CAR024/3.jpg",
+        "images/cars/CAR024/4.jpg",
+        "images/cars/CAR024/5.jpg",
+        "images/cars/CAR024/6.jpg",
+        "images/cars/CAR024/7.jpg"
+    ],
+    description: "MG RX5 Performance 2023، خليجي وارد وكالة عمان. اللون الخارجي أبيض والداخلي بيج جلد.",
+    features: [
+        "تشغيل بصمة",
+        "شاشة كاميرا + نافيجيشن",
+        "حساسات أمامية وخلفية",
+        "فتحة سقف بانوراما",
+        "مقاعد جلد مع تبريد وتسخين",
+        "تكييف خلفي",
+        "تحكم من المقود",
+        "كاميرات 360",
+        "عداد ديجيتال",
+        "شاشة كبيرة تحكم الصوت والتكييف",
+        "مانع الانزلاق",
+        "نزول من المنحدرات",
+        "إضاءات Full LED",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+
+
 ];
