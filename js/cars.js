@@ -990,5 +990,75 @@ const cars = [
     available: true
 },
 
-
+{
+    id: "CAR026",
+    brand: "BMW",
+    model: "X4",
+    year: 2017,
+    mileage: 68000,
+    price: 7800,
+    engine: "I4-2000 CC",
+    transmission: "Automatic",
+    drivetrain: "غير محدد",
+    image: "images/cars/CAR026/1.jpg",
+    images: [
+        "images/cars/CAR026/1.jpg",
+        "images/cars/CAR026/2.jpg",
+        "images/cars/CAR026/3.jpg",
+        "images/cars/CAR026/4.jpg",
+        "images/cars/CAR026/5.jpg",
+        "images/cars/CAR026/6.jpg",
+        "images/cars/CAR026/7.jpg"
+    ],
+    description: "BMW X4 2017، خليجي وارد وكالة عمان. اللون الخارجي أسود والداخلي بني جلد.",
+    features: [
+        "تشغيل بصمة",
+        "شاشة كاميرا + نافيجيشن",
+        "تحكم ستيرنج",
+        "مانع الانزلاق",
+        "مقاعد جلد كهربائية",
+        "فتحة سقف",
+        "تكييف خلفي",
+        "كاميرات محيطية",
+        "نقطة عمياء",
+        "حساسات أمامية وخلفية",
+        "وضعية القيادة",
+        "دبة خلفية كهربائية",
+        "سماعات Harman Kardon",
+        "بروجيكتر",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+{
+    id: "CAR025",
+    brand: "Hyundai",
+    model: "Accent",
+    year: 2023,
+    mileage: 124000,
+    price: 4000,
+    engine: "I4-1600 CC",
+    transmission: "Automatic",
+    drivetrain: "غير محدد",
+    image: "images/cars/CAR025/1.jpg",
+    images: [
+        "images/cars/CAR025/1.jpg",
+        "images/cars/CAR025/2.jpg",
+        "images/cars/CAR025/3.jpg",
+        "images/cars/CAR025/4.jpg",
+        "images/cars/CAR025/5.jpg",
+        "images/cars/CAR025/6.jpg",
+        "images/cars/CAR025/7.jpg"
+    ],
+    description: "Hyundai Accent 2023، خليجي وارد وكالة عمان. اللون الخارجي فضي والداخلي بيج مخمل.",
+    features: [
+        "تحكم ستيرنج",
+        "مانع الانزلاق",
+        "تكييف خلفي",
+        "مفتاحين الوكالة",
+        "حساسات خلفية",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
 ];
