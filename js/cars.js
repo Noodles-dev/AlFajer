@@ -1,93 +1,10 @@
 
 const cars = [
 
-    // 1. Toyota Land Cruiser GXR 2016
-    {
-        id: "CAR001",
-        brand: "Toyota",
-        model: "Land Cruiser GXR",
-        year: 2016,
-        mileage: 292000,
-        price: 15800,
-
-        origin: "خليجي / وارد وكالة عمان",
-        exteriorColor: "أبيض",
-        interiorColor: "بيج جلد",
-        transmission: "Automatic",
-        cylinders: 8,
-        engine: "V8-4600 CC",
-        drivetrain: "",
-
-        image: "images/cars/CAR001/1.jpg",
-        images: [
-            "images/cars/CAR001/1.jpg",
-             "images/cars/CAR001/2.jpg",
-              "images/cars/CAR001/3.jpg",
-               "images/cars/CAR001/4.jpg",
-                "images/cars/CAR001/5.jpg"
-        ],
-
-        description: "تويوتا لاند كروزر GXR بحالة مميزة.",
-        features: [
-            "تشغيل بصمة",
-            "شاشة كاميرا",
-            "تحكم ستييرنج",
-            "مانع انزلاق",
-            "شاشة خلفية",
-            "مقاعد جلد كهربائية",
-            "فتحة سقف",
-            "ثلاجة",
-            "تكييف خلفي",
-            "تشغيل عن بعد",
-            "العديد من المواصفات"
-        ],
-
-        available: true
-    },
+   
 
 
-    // 2. Mazda CX-3 2019
-    {
-        id: "CAR002",
-        brand: "Mazda",
-        model: "CX-3",
-        year: 2019,
-        mileage: 109000,
-        price: 3400,
-
-        origin: "خليجي / وارد وكالة عمان",
-        exteriorColor: "أبيض",
-        interiorColor: "أسود مخمل",
-        transmission: "Automatic",
-        cylinders: 4,
-        engine: "I4-2000 CC",
-        drivetrain: "",
-
-        image: "images/cars/CAR002/1.jpg",
-        images: [
-            "images/cars/CAR002/1.jpg",
-            "images/cars/CAR002/2.jpg","images/cars/CAR002/3.jpg",
-            "images/cars/CAR002/4.jpg",
-            "images/cars/CAR002/5.jpg",
-            "images/cars/CAR002/6.jpg"
-        ],
-
-        description: "مازدا CX-3 موديل 2019.",
-        features: [
-            "تشغيل بصمة",
-            "شاشة كاميرا + نفجيشن",
-            "تحكم ستييرنج",
-            "شاشة تحكم باللمس",
-            "مانع انزلاق",
-            "مود سبورت",
-            "العديد من المواصفات",
-            "تأمين شامل",
-            "مفتاحين الوكالة"
-        ],
-
-        available: true
-    },
-
+   
 
     {
     id: "CAR003",
@@ -132,47 +49,7 @@ const cars = [
      available: true
   },
 
-    // 4. Mitsubishi Pajero 2018
-    {
-        id: "CAR004",
-        brand: "Mitsubishi",
-        model: "Pajero",
-        year: 2018,
-        mileage: 192000,
-        price: 4800,
-
-        origin: "خليجي / وارد وكالة عمان",
-        exteriorColor: "أبيض",
-        interiorColor: "بيج جلد",
-        transmission: "Automatic",
-
-        engine: "V6-3500 CC",
-        drivetrain: "",
-
-        image: "images/cars/CAR004/1.jpg",
-        images: [
-            "images/cars/CAR004/1.jpg",
-             "images/cars/CAR004/2.jpg",
-              "images/cars/CAR004/3.jpg",
-               "images/cars/CAR004/4.jpg",
-                "images/cars/CAR004/5.jpg"
-        ],
-
-        description: "ميتسوبيشي باجيرو موديل 2018.",
-        features: [
-            "شاشة كاميرا + نفجيشن",
-            "حساسات أمامية وخلفية",
-            "فتحة سقف",
-            "مقاعد جلد مع تبريد وتسخين",
-            "تكييف خلفي مركزي",
-            "جير دبل",
-            "تحكم من المقود",
-            "العديد من المواصفات"
-        ],
-
-        available: true
-    },
-
+    
 
     // 5. Mercedes-Benz G63 AMG 2015
     {
@@ -1061,4 +938,152 @@ const cars = [
     ],
     available: true
 },
+
+
+{
+    id: "CAR002",
+    brand: "GMC",
+    model: "Acadia SLE",
+    year: 2018,
+    mileage: 96000,
+    price: 5500,
+    engine: "V6-3500 CC",
+    transmission: "Automatic",
+    drivetrain: "AWD",
+    image: "images/cars/CAR002/1.jpg",
+    images: [
+        "images/cars/CAR002/1.jpg",
+        "images/cars/CAR002/2.jpg",
+        "images/cars/CAR002/3.jpg",
+        "images/cars/CAR002/4.jpg",
+        "images/cars/CAR002/5.jpg",
+        "images/cars/CAR002/6.jpg",
+        "images/cars/CAR002/7.jpg"
+    ],
+    description: "GMC Acadia SLE 2018، خليجي وارد خليجي عمان. اللون الخارجي عنابي والداخلي بيج مخمل.",
+    features: [
+        "كاميرا خلفية",
+        "تشغيل بصمة",
+        "شاشة وسطية كبيرة",
+        "نقطة عمياء",
+        "مثبت السرعة",
+        "تكييف خلفي مركزي",
+        "مانع الانزلاق",
+        "AWD",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+{
+    id: "CAR001",
+    brand: "Audi",
+    model: "Q7",
+    year: 2014,
+    mileage: 104000,
+    price: 3500,
+    engine: "V6-3000 CC",
+    transmission: "Automatic",
+    drivetrain: "غير محدد",
+    image: "images/cars/CAR001/1.jpg",
+    images: [
+        "images/cars/CAR001/1.jpg",
+        "images/cars/CAR001/2.jpg",
+        "images/cars/CAR001/3.jpg",
+        "images/cars/CAR001/4.jpg",
+        "images/cars/CAR001/5.jpg",
+        "images/cars/CAR001/6.jpg",
+        "images/cars/CAR001/7.jpg"
+    ],
+    description: "Audi Q7 2014، خليجي وارد وكالة عمان. اللون الخارجي بني والداخلي بيج جلد.",
+    features: [
+        "فتحة سقف بانوراما",
+        "تشغيل بصمة",
+        "حساسات أمامية وخلفية",
+        "كاميرا خلفية",
+        "مقاعد بيج كهربائية",
+        "تحكم ستيرنج",
+        "مانع الانزلاق",
+        "تكييف خلفي مع تحكم",
+        "دبة كهربائية",
+        "مقاعد خلفية 7 ركاب",
+        "مفتاحين الوكالة",
+        "صيانة الوكالة",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+{
+    id: "CAR004",
+    brand: "Land Rover",
+    model: "Discovery",
+    year: 2017,
+    mileage: 144000,
+    price: 6800,
+    engine: "V6-3000 CC",
+    transmission: "Automatic",
+    drivetrain: "غير محدد",
+    image: "images/cars/CAR004/1.jpg",
+    images: [
+        "images/cars/CAR004/1.jpg",
+        "images/cars/CAR004/2.jpg",
+        "images/cars/CAR004/3.jpg",
+        "images/cars/CAR004/4.jpg",
+        "images/cars/CAR004/5.jpg",
+        "images/cars/CAR004/6.jpg",
+        "images/cars/CAR004/7.jpg",
+         "images/cars/CAR004/8.jpg"
+    ],
+    description: "Land Rover Discovery 2017، خليجي وارد وكالة عمان. اللون الخارجي أحمر والداخلي بيج جلد.",
+    features: [
+        "تشغيل بصمة",
+        "دخول بصمة",
+        "تحكم ستيرنج",
+        "مانع الانزلاق",
+        "تكييف خلفي مع تحكم",
+        "دبة كهربائية",
+        "شاشة أمامية نافيجيشن + كاميرا خلفية",
+        "حساسات أمامية وخلفية",
+        "سماعات MERIDIAN",
+        "فتحة سقف",
+        "نظام نزول عن المنحدرات",
+        "مقاعد خلفية 7 ركاب",
+        "مفتاحين الوكالة",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+{
+    id: "CAR027",
+    brand: "GMC",
+    model: "Terrain",
+    year: 2019,
+    mileage: 75000,
+    price: 4800,
+    engine: "I4-1500 CC",
+    transmission: "Automatic",
+    drivetrain: "غير محدد",
+    image: "images/cars/CAR027/1.jpg",
+    images: [
+        "images/cars/CAR027/1.jpg",
+        "images/cars/CAR027/2.jpg",
+        "images/cars/CAR027/3.jpg",
+        "images/cars/CAR027/4.jpg",
+        "images/cars/CAR027/5.jpg",
+        "images/cars/CAR027/6.jpg",
+        "images/cars/CAR027/7.jpg"
+    ],
+    description: "GMC Terrain 2019، خليجي وارد وكالة عمان. اللون الخارجي أزرق والداخلي هيلوس مخمل.",
+    features: [
+        "تشغيل بصمة",
+        "دخول بصمة",
+        "تحكم ستيرنج",
+        "مانع الانزلاق",
+        "تكييف خلفي",
+        "شاشة أمامية كار بلاي + كاميرا خلفية",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+
+
 ];
