@@ -478,38 +478,6 @@ const cars = [
 },
 
 {
-    id: "CAR015",
-    brand: "Suzuki",
-    model: "Vitara ALLGRIP",
-    year: 2022,
-    mileage: 99000,
-    price: 4200,
-    engine: "I4-1600 CC",
-    transmission: "Automatic",
-    drivetrain: "4WD",
-    image: "images/cars/CAR015/1.jpg",
-    images: [
-        "images/cars/CAR015/1.jpg",
-            "images/cars/CAR015/2.jpg",
-            "images/cars/CAR015/3.jpg",
-            "images/cars/CAR015/4.jpg",
-            "images/cars/CAR015/5.jpg"
-    ],
-    description: "Suzuki Vitara 2022، وارد خليجي ووكالة عمان. اللون الخارجي أصفر وأسود والداخلي أسود مخمل.",
-    features: [
-        "تشغيل بصمة",
-        "تحكم من المقود",
-        "حساسات أمامية وخلفية",
-        "مفتاحين الوكالة",
-        "مانع الانزلاق",
-        "نظام النزول على المنحدرات",
-        "بلوتوث",
-        "العديد من المواصفات"
-    ],
-    available: true
-},
-
-{
     id: "CAR016",
     brand: "GMC",
     model: "Sierra",
@@ -1052,13 +1020,15 @@ const cars = [
     ],
     available: true
 },
+
+   
 {
     id: "CAR027",
-    brand: "GMC",
-    model: "Terrain",
-    year: 2019,
-    mileage: 75000,
-    price: 4800,
+    brand: "Suzuki",
+    model: "Ciaz",
+    year: 2023,
+    mileage: 145000,
+    price: 3200,
     engine: "I4-1500 CC",
     transmission: "Automatic",
     drivetrain: "غير محدد",
@@ -1072,18 +1042,131 @@ const cars = [
         "images/cars/CAR027/6.jpg",
         "images/cars/CAR027/7.jpg"
     ],
-    description: "GMC Terrain 2019، خليجي وارد وكالة عمان. اللون الخارجي أزرق والداخلي هيلوس مخمل.",
+    description: "Suzuki Ciaz 2023، خليجي وارد وكالة عمان. اللون الخارجي أبيض والداخلي بيج مخمل.",
     features: [
-        "تشغيل بصمة",
-        "دخول بصمة",
-        "تحكم ستيرنج",
-        "مانع الانزلاق",
+        "بلوتوث",
         "تكييف خلفي",
-        "شاشة أمامية كار بلاي + كاميرا خلفية",
+        "USB",
+        "AUX",
         "العديد من المواصفات"
     ],
     available: true
 },
-
+{
+    id: "CAR015",
+    brand: "Toyota",
+    model: "Camry XLE",
+    year: 2018,
+    mileage: 189000,
+    price: 6500,
+    engine: "I4-2500 CC",
+    transmission: "Automatic",
+    drivetrain: "غير محدد",
+    image: "images/cars/CAR015/1.jpg",
+    images: [
+        "images/cars/CAR015/1.jpg",
+        "images/cars/CAR015/2.jpg",
+        "images/cars/CAR015/3.jpg",
+        "images/cars/CAR015/4.jpg",
+        "images/cars/CAR015/5.jpg",
+        "images/cars/CAR015/6.jpg",
+        "images/cars/CAR015/7.jpg"
+    ],
+    description: "Toyota Camry XLE 2018، وارد كلين تايتل. اللون الخارجي أبيض والداخلي بيج جلد.",
+    features: [
+        "تشغيل بصمة",
+        "شاشة كاميرا",
+        "تحكم ستيرنج",
+        "مانع الانزلاق",
+        "مقاعد جلد كهربائية",
+        "فتحة سقف بانوراما",
+        "تكييف خلفي",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+{
+    id: "CAR028",
+    brand: "BMW",
+    model: "530i Highline",
+    year: 2018,
+    mileage: 130000,
+    price: 8800,
+    engine: "I4-2000 CC",
+    transmission: "Automatic",
+    drivetrain: "غير محدد",
+    image: "images/cars/CAR028/1.jpg",
+    images: [
+        "images/cars/CAR028/1.jpg",
+        "images/cars/CAR028/2.jpg",
+        "images/cars/CAR028/3.jpg",
+        "images/cars/CAR028/4.jpg",
+        "images/cars/CAR028/5.jpg",
+        "images/cars/CAR028/6.jpg",
+        "images/cars/CAR028/7.jpg"
+    ],
+    description: "BMW 530i Highline 2018، خليجي وارد وكالة عمان. اللون الخارجي أبيض والداخلي بني جلد.",
+    features: [
+        "فتحة سقف بانوراما",
+        "تشغيل بصمة",
+        "حساسات أمامية وخلفية",
+        "كاميرات 360",
+        "مقاعد كهربائية",
+        "تحكم ستيرنج",
+        "مانع الانزلاق",
+        "تكييف خلفي مع تحكم",
+        "شاشات خلفية",
+        "أبواب شفط",
+        "دبة كهربائية",
+        "إضاءة داخلية متعددة الألوان",
+        "نافيجيشن",
+        "عداد ديجيتال",
+        "نقطة عمياء",
+        "الخروج عن المسار",
+        "رادار مانع التصادم",
+        "قيادة ذاتية",
+        "بروجيكتر",
+        "مفتاحين الوكالة",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
+{
+    id: "CAR029",
+    brand: "Mitsubishi",
+    model: "Montero Sport",
+    year: 2022,
+    mileage: 76000,
+    price: 8500,
+    engine: "V6-3000 CC",
+    transmission: "Automatic",
+    drivetrain: "4WD",
+    image: "images/cars/CAR029/1.jpg",
+    images: [
+        "images/cars/CAR029/1.jpg",
+        "images/cars/CAR029/2.jpg",
+        "images/cars/CAR029/3.jpg",
+        "images/cars/CAR029/4.jpg",
+        "images/cars/CAR029/5.jpg",
+        "images/cars/CAR029/6.jpg",
+        "images/cars/CAR029/7.jpg"
+    ],
+    description: "Mitsubishi Montero Sport 2022، خليجي وارد وكالة عمان. اللون الخارجي رمادي والداخلي بيج مخمل.",
+    features: [
+        "تشغيل بصمة",
+        "حساسات أمامية وخلفية",
+        "كاميرا خلفية",
+        "شاشة أمامية",
+        "تحكم ستيرنج",
+        "مانع الانزلاق",
+        "تكييف خلفي مركزي",
+        "عداد ديجيتال",
+        "Auto Hold",
+        "دبل إلكتروني",
+        "مقاعد خلفية 7 ركاب",
+        "العديد من المواصفات"
+    ],
+    available: true
+},
 
 ];
